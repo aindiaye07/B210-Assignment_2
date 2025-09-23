@@ -9,4 +9,10 @@ c) Expected Output:
 The program prints the maximum and minimum restaurant party size.
 
 d) Type of Execution: 
-The program involves the following types of execution:
+The program involves the following types of conditional execution: 
+Nested Decisions
+Two-Way Decisions
+Multi-Way Decisions
+
+Possible Improvements:
+- Program could handle errors in a better manner.
