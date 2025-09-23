@@ -69,3 +69,6 @@ if __name__ == '__main__':
         print(f"Wrote results to {outp}")
     else:
         print('\n'.join(result_lines))
+        Overview of Data​
+min = 1
+max = 6
